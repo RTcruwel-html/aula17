@@ -1,0 +1,93 @@
+body {
+    background-color: #000;
+    color: #fff;
+    font-family: 'Courier New', Courier, monospace;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    overflow: hidden;
+}
+
+#game-container {
+    text-align: center;
+    border: 2px solid #fff;
+    padding: 20px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+#game-title {
+    font-size: 3em;
+    color: #0f0;
+    text-shadow: 
+        0 0 5px #0f0,
+        0 0 10px #0f0,
+        0 0 20px #0f0,
+        0 0 40px #0f0;
+    margin-bottom: 20px;
+    background: none;
+}
+
+#score-container {
+    margin-bottom: 10px;
+}
+
+#trophy {
+    font-size: 5em;
+    margin-top: 20px;
+}
+
+#intro {
+    width: 800px;
+    height: 600px;
+    position: relative;
+    background: url('https://i.imgur.com/2L6C4j1.png') no-repeat center center;
+    background-size: cover;
+    display: block;
+}
+
+#rocket {
+    width: 100px;
+    height: 200px;
+    background: url('https://i.imgur.com/u5A0T9G.png') no-repeat center center;
+    background-size: contain;
+    position: absolute;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    transition: bottom 5s ease-in-out;
+}
+
+#countdown {
+    font-size: 4em;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-shadow: 2px 2px 8px #ff0000;
+}
+
+.decoration {
+    width: 150px;
+    height: 150px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+#left-decoration {
+    left: -180px;
+    background-image: url('https://i.imgur.com/6h06Rj9.png');
+}
+
+#right-decoration {
+    right: -180px;
+    background-image: url('https://i.imgur.com/6h06Rj9.png');
+}
